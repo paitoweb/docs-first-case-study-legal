@@ -4,9 +4,15 @@ Estudo de caso sobre uso de documentação estruturada como fonte de verdade par
 
 O projeto demonstra uma adaptação do método docs-first, originalmente usado em desenvolvimento de software, para um fluxo jurídico: primeiro os documentos brutos são analisados e transformados em documentação verificável; depois a peça jurídica é redigida a partir dessa base; por fim, a cobertura entre teses, normas, decisões e pedidos é auditada.
 
-> Aviso: este repositório usa um caso fictício, criado para fins de estudo e demonstração. Nomes, documentos, CPFs, CNPJ, números de processos internos e demais dados do dossiê são simulados. O conteúdo não constitui orientação jurídica.
+## Artigo no Medium
 
-![Índice da documentação](docs-imgs/index.png)
+Este repositório acompanha o artigo **"Docs-First no Direito: Como Documentação Estruturada Transformou a Redação de Peças Jurídicas com IA"**.
+
+Enquanto a URL pública da versão jurídica no Medium não estiver registrada neste README, o artigo anterior que apresenta o método Docs-First está disponível em: [Docs-First: How Structured Documentation Transformed My Way of Building with AI](https://medium.com/@fabricio_12873/docs-first-no-direito-como-documenta%C3%A7%C3%A3o-estruturada-transformou-a-reda%C3%A7%C3%A3o-de-pe%C3%A7as-jur%C3%ADdicas-com-c750c4fd50b3).
+
+![Cover](cover.png)
+
+> Aviso: este repositório usa um caso fictício, criado para fins de estudo e demonstração. Nomes, documentos, CPFs, CNPJ, números de processos internos e demais dados do dossiê são simulados. O conteúdo não constitui orientação jurídica.
 
 ## Contexto
 
